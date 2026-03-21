@@ -1,2 +1,3 @@
-# micro-microservice-3pqq
-Automated issue comment bot repository
+# Micro Microservice 3Pqq
+
+Automated issue comment bot repository.
